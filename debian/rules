@@ -30,10 +30,6 @@ override_dh_auto_build:
     #- vendor (v3)
 	#cd data && ./genkey_vendor.sh $(key_path) $(vendor_name_1) && cd -
 
-# dh_make generated override targets
-# This is example for Cmake (See https://bugs.debian.org/641051 )
-#override_dh_auto_configure:
-#	dh_auto_configure -- #	-DCMAKE_LIBRARY_PATH=$(DEB_HOST_MULTIARCH)
 override_dh_auto_clean:
 
 override_dh_install:
