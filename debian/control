@@ -2,8 +2,8 @@ Source: gooroom-exe-protector
 Section: utils
 Priority: optional
 Maintainer: gooroom <gooroom@gooroom.kr>
-Build-Depends: debhelper (>= 9), openssl
-Standards-Version: 3.9.8
+Build-Depends: debhelper-compat (= 13), openssl
+Standards-Version: 4.7.0
 Homepage: http://www.gooroom.kr
 #Vcs-Browser: https://git.gooroom.kr/gooroom-exe-protector.git
 
