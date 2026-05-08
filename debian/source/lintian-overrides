@@ -1,0 +1,4 @@
+gooroom-exe-protector source: no-nmu-in-changelog
+gooroom-exe-protector source: source-nmu-has-incorrect-version-number
+gooroom-exe-protector source: latest-debian-changelog-entry-without-new-date
+gooroom-exe-protector source: unknown-field Original-Maintainer

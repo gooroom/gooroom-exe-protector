@@ -1,7 +1,8 @@
 Source: gooroom-exe-protector
 Section: utils
 Priority: optional
-Maintainer: gooroom <gooroom@gooroom.kr>
+Maintainer: Gooroom <gooroom@gooroom.kr>
+XSBC-Original-Maintainer: gooroom <gooroom@gooroom.kr>
 Build-Depends: debhelper-compat (= 13), openssl
 Standards-Version: 4.7.0
 Homepage: http://www.gooroom.kr

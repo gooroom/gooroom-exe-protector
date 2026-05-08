@@ -1,3 +1,9 @@
+gooroom-exe-protector (5.0.0+grm5u1) gooroom-5.0; urgency=medium
+
+  * Release for gooroom-5.0 (Debian Trixie)
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Sat, 09 May 2026 05:59:23 +0900
+
 gooroom-exe-protector (5.0.0+grm5~alpha1) UNRELEASED; urgency=medium
 
   * Update version to gooroom-5.0 alpha1 release
