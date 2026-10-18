@@ -9,6 +9,7 @@ Homepage: http://www.gooroom.kr
 
 Package: gooroom-exe-protector
 Architecture: amd64
+Depends: linux-image-amd64 (>= 6.1.187-1+grm4u2)
 Description: Gooroom Platform execution protector
  Integrity Measurement Architecture(IMA) Settings for PC(s)
  that do not support Secureboot
