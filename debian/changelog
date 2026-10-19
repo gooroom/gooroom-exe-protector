@@ -1,3 +1,13 @@
+gooroom-exe-protector (0.4.0+grm4u1) unstable; urgency=medium
+
+  * [#1535] Load organization-signed certificates placed in /etc/keys/ima
+    at boot, so executables signed with an organization's own key are
+    trusted without the Gooroom private key.
+  * [#1554] Require a kernel that accepts organization certificates
+    (linux-image-amd64 6.1.187-1+grm4u2 or later).
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 19 Oct 2026 14:35:53 +0900
+
 gooroom-exe-protector (0.3.3+grm4u1) unstable; urgency=medium
 
   [ jongkyung.woo ]
