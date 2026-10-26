@@ -1,3 +1,11 @@
+gooroom-exe-protector (0.4.1+grm4u1) unstable; urgency=medium
+
+  * [#1590] Read the IMA certificates and policy from the installed root file
+    system at boot, so executable protection also works with the signed
+    initrd shipped by gooroom-boot-protector.
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Mon, 26 Oct 2026 13:05:32 +0900
+
 gooroom-exe-protector (0.4.0+grm4u1) unstable; urgency=medium
 
   * [#1535] Load organization-signed certificates placed in /etc/keys/ima
